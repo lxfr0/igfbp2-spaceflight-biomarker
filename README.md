@@ -13,7 +13,8 @@ Candidate Indicator of Spaceflight-Associated Cancellous Bone Loss*.
 
 ## Versioned manuscript snapshot
 
-The analysis state supporting the submission-ready manuscript is tagged
+The analysis state supporting the manuscript submitted to *Gravitational and
+Space Research* on October 26, 2026, is tagged
 [`v1.0.0`](https://github.com/lxfr0/igfbp2-spaceflight-biomarker/tree/v1.0.0)
 (23 October 2026). The tag fixes the code version; source data remain available
 from NASA OSDR under OSD-977 and OSD-342 and are not redistributed here.
